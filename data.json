@@ -1,0 +1,18 @@
+{
+  "categories": [
+    {"id": "vets", "name": "Veterinarians", "icon": "🏥", "count": 156},
+    {"id": "groomers", "name": "Groomers", "icon": "✂️", "count": 89},
+    {"id": "kennels", "name": "Kennels & Boarding", "icon": "🏠", "count": 67},
+    {"id": "pet-sitters", "name": "Pet Sitters & Walkers", "icon": "🚶", "count": 124},
+    {"id": "trainers", "name": "Trainers", "icon": "🎓", "count": 45},
+    {"id": "pet-shops", "name": "Pet Shops", "icon": "🛒", "count": 78}
+  ],
+  "listings": [
+    {"id": 1, "name": "Sandton Veterinary Clinic", "category": "vets", "description": "Professional veterinary care in the heart of Sandton. Open 24/7 for emergencies.", "location": "Sandton, Johannesburg", "rating": 4.8, "reviews": 120, "featured": true},
+    {"id": 2, "name": "Paws & Claws Grooming Spa", "category": "groomers", "description": "Luxury grooming services for dogs and cats.", "location": "Cape Town", "rating": 4.9, "reviews": 85, "featured": true},
+    {"id": 3, "name": "Happy Tails Boarding Kennels", "category": "kennels", "description": "Safe and comfortable boarding for dogs.", "location": "Durban North", "rating": 4.7, "reviews": 64, "featured": true},
+    {"id": 4, "name": "Reliable Pet Care SA", "category": "pet-sitters", "description": "Trusted house sitting and dog walking services.", "location": "Pretoria", "rating": 4.9, "reviews": 201, "featured": true},
+    {"id": 5, "name": "K9 Academy SA", "category": "trainers", "description": "Professional dog training for all ages.", "location": "Johannesburg", "rating": 4.8, "reviews": 92, "featured": true},
+    {"id": 6, "name": "Pet Haven Superstore", "category": "pet-shops", "description": "Premium pet food, toys and accessories.", "location": "Centurion", "rating": 4.6, "reviews": 156, "featured": true}
+  ]
+}
